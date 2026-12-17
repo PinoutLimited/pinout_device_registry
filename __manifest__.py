@@ -3,7 +3,7 @@
     "version": "17.0.1.16.0",
     "category": "Inventory/Manufacturing",
     "summary": "Generic hardware device registry for physical device identity, lifecycle, bundles, and final serial linkage",
-    "author": "Pinout LTD",
+    "author": "Pinout Limited",
     "license": "Other OSI approved licence",  # Apache-2.0
     "depends": [
         "base",
